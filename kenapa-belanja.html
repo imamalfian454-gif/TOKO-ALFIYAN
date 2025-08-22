@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenapa Belanja di ALFIYAN COLLECTION?</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(120deg,#f8f9fa 70%,#f1c40f 100%);
+      color: #333;
+      margin: 0;
+    }
+    .container {
+      max-width: 700px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 8px 32px rgba(44,62,80,0.10);
+      padding: 48px 32px 40px 32px;
+      position: relative;
+      overflow: hidden;
+    }
+    .container::before {
+      content: "";
+      position: absolute;
+      left: -60px; top: -60px;
+      width: 160px; height: 160px;
+      background: radial-gradient(circle,#f1c40f 60%,#fff0 100%);
+      opacity: .18;
+      z-index: 0;
+    }
+    .container::after {
+      content: "";
+      position: absolute;
+      right: -60px; bottom: -60px;
+      width: 160px; height: 160px;
+      background: radial-gradient(circle,#27ae60 60%,#fff0 100%);
+      opacity: .13;
+      z-index: 0;
+    }
+    h1 {
+      color: #f1c40f;
+      text-align: center;
+      margin-bottom: 24px;
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 8px #f1c40f33;
+      position: relative;
+      z-index: 1;
+      animation: fadeInDown 1.2s;
+    }
+    @keyframes fadeInDown {
+      0% { opacity:0; transform:translateY(-40px);}
+      100% { opacity:1; transform:translateY(0);}
+    }
+    p {
+      font-size: 1.13rem;
+      margin-bottom: 18px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      animation: fadeIn 1.5s;
+    }
+    ul {
+      margin-top: 18px;
+      position: relative;
+      z-index: 1;
+      animation: fadeInUp 1.5s;
+    }
+    @keyframes fadeInUp {
+      0% { opacity:0; transform:translateY(40px);}
+      100% { opacity:1; transform:translateY(0);}
+    }
+    li {
+      margin-bottom: 14px;
+      font-size: 1.08rem;
+      padding: 12px 18px;
+      background: linear-gradient(90deg,#f9e79f 70%,#fff 100%);
+      border-radius: 8px;
+      box-shadow: 0 2px 8px #f1c40f11;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: .3s;
+      position: relative;
+    }
+    li:hover {
+      background: linear-gradient(90deg,#27ae60 60%,#f1c40f 100%);
+      color: #fff;
+      transform: scale(1.03);
+      box-shadow: 0 4px 16px #27ae6022;
+    }
+    li::before {
+      content: "✔️";
+      font-size: 1.1em;
+      color: #27ae60;
+      margin-right: 6px;
+      transition: .3s;
+    }
+    li:hover::before {
+      color: #fff;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 38px;
+      position: relative;
+      z-index: 1;
+    }
+    .cta a {
+      background: linear-gradient(90deg,#27ae60,#2468ac);
+      color: #fff;
+      padding: 14px 38px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.13rem;
+      box-shadow: 0 2px 12px #2468ac22;
+      letter-spacing: 0.5px;
+      transition: .3s;
+      animation: pulseBtn 2s infinite;
+      display: inline-block;
+    }
+    .cta a:hover {
+      background: linear-gradient(90deg,#f1c40f,#27ae60);
+      color: #2468ac;
+      transform: scale(1.07);
+      box-shadow: 0 4px 18px #f1c40f44;
+    }
+    @keyframes pulseBtn {
+      0%,100% { box-shadow: 0 2px 12px #2468ac22;}
+      50% { box-shadow: 0 6px 24px #27ae6022;}
+    }
+    /* Responsive */
+    @media (max-width:700px) {
+      .container { padding: 24px 8px; }
+      h1 { font-size: 1.5rem;}
+      .cta a { font-size: 1rem; padding: 12px 18px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Kenapa Belanja di ALFIYAN COLLECTION?</h1>
+    <p>
+      Kami selalu berkomitmen memberikan pengalaman belanja terbaik untuk Anda.<br>
+      Berikut alasan kenapa <b>ALFIYAN COLLECTION</b> jadi pilihan tepat:
+    </p>
+    <ul>
+      <li><b>Produk Original & Berkualitas</b> – Semua barang dijamin asli dan menggunakan bahan premium.</li>
+      <li><b>Harga Bersahabat</b> – Dapatkan harga terbaik dengan promo menarik setiap bulan.</li>
+      <li><b>Pelayanan Cepat & Ramah</b> – Tim kami siap membantu Anda kapan saja melalui WhatsApp & Email.</li>
+      <li><b>Pengiriman Aman & Cepat</b> – Didukung ekspedisi terpercaya, barang sampai dengan selamat.</li>
+      <li><b>Garansi & Pengembalian Mudah</b> – Belanja tanpa khawatir, ada garansi dan proses retur yang mudah.</li>
+      <li><b>Gratis Ongkir & Hadiah Menarik</b> – Nikmati gratis ongkir dan hadiah untuk pembeli setia.</li>
+      <li><b>Ulasan & Rating Nyata</b> – Lihat ulasan asli dari pembeli lain sebelum Anda membeli.</li>
+    </ul>
+    <div class="cta">
+      <a href="Untitled-1.html">Mulai Belanja Sekarang</a>
+    </div>
+  </div>
+</body>
+</html>

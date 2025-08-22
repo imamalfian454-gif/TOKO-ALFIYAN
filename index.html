@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALFIYAN COLLECTION - Toko Baju Modern</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(120deg,#f8f9fa 70%,#f1c40f 100%);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #2468ac, #27ae60);
+      color: #fff;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px rgba(44,62,80,0.08);
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #f1c40f;
+      letter-spacing: 1px;
+      text-shadow: 0 2px 8px rgba(44,62,80,0.12);
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.05rem;
+      transition: color 0.3s;
+      padding: 6px 14px;
+      border-radius: 6px;
+    }
+    nav ul li a:hover {
+      color: #2468ac;
+      background: #f1c40f;
+    }
+    .hero {
+      /* Ganti background image dengan yang lebih estetik */
+      background: url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      color: #222;
+      text-align: center;
+      padding: 110px 20px 60px 20px;
+      position: relative;
+    }
+    .hero-content {
+      background: rgba(255,255,255,0.85);
+      border-radius: 18px;
+      max-width: 480px;
+      margin: 0 auto 30px;
+      padding: 32px 24px;
+      box-shadow: 0 4px 24px rgba(44,62,80,0.12);
+    }
+    .hero h2 {
+      font-size: 2.7rem;
+      margin-bottom: 15px;
+      color: #2468ac;
+      font-weight: 700;
+    }
+    .hero p {
+      font-size: 1.15rem;
+      color: #333;
+      margin-bottom: 18px;
+    }
+    .hero .cta-btn {
+      display: inline-block;
+      margin-top: 18px;
+      background: #27ae60;
+      color: #fff;
+      padding: 12px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 2px 8px rgba(39,174,96,0.12);
+      transition: .3s;
+      font-size: 1.1rem;
+    }
+    .hero .cta-btn:hover {
+      background: #2468ac;
+      color: #fff;
+    }
+    /* PROMOSI */
+    .promo-box {
+      margin:40px auto 0; 
+      max-width:500px; 
+      background:linear-gradient(90deg,#f1c40f,#f9e79f); 
+      color:#2c3e50; 
+      border-radius:12px; 
+      padding:24px 18px; 
+      box-shadow:0 2px 12px rgba(0,0,0,0.07); 
+      font-size:1.15rem;
+    }
+    /* MODEL PRODUK */
+    .model-produk-wrap {
+      margin:48px auto 0; 
+      max-width:900px;
+    }
+    .model-produk-wrap h3 {
+      text-align:center; 
+      color:#2468ac; 
+      margin-bottom:24px;
+      font-size:1.3rem;
+      font-weight:700;
+    }
+    .model-produk-list {
+      display:flex; 
+      flex-wrap:wrap; 
+      gap:28px; 
+      justify-content:center;
+    }
+    .card-model {
+      background:#fff;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.07);
+      width:170px;
+      padding:18px;
+      text-align:center;
+      transition:.3s;
+      cursor:pointer;
+      position:relative;
+    }
+    .card-model:hover {
+      box-shadow:0 8px 24px rgba(39,174,96,0.18);
+      transform:translateY(-8px) scale(1.04);
+      border:2px solid #27ae60;
+    }
+    .card-model img {
+      width:100%;
+      border-radius:8px;
+      height:120px;
+      object-fit:cover;
+      box-shadow:0 2px 8px rgba(44,62,80,0.08);
+    }
+    .card-title {
+      margin-top:10px;
+      font-weight:600;
+      color:#2468ac;
+      font-size:1.08rem;
+    }
+    .card-desc {
+      color:#888;
+      font-size:0.95rem;
+    }
+    /* TESTIMONI */
+    .testimoni-wrap {
+      margin:48px auto 0; 
+      max-width:700px;
+    }
+    .testimoni-wrap h3 {
+      text-align:center; 
+      color:#27ae60; 
+      margin-bottom:18px;
+      font-size:1.15rem;
+      font-weight:700;
+    }
+    .testimoni-list {
+      display:flex;flex-wrap:wrap;gap:18px;justify-content:center;
+    }
+    .testimoni-card {
+      background:#fff;
+      border-radius:10px;
+      box-shadow:0 2px 8px rgba(0,0,0,0.07);
+      padding:18px;
+      width:220px;
+      font-size:1rem;
+      transition:.3s;
+    }
+    .testimoni-card:hover {
+      box-shadow:0 8px 24px rgba(241,196,15,0.18);
+      transform:scale(1.04);
+    }
+    .testimoni-card .stars {
+      font-size:1.1rem;
+      font-weight:600;
+      color:#2468ac;
+    }
+    .testimoni-card .nama {
+      margin-top:8px;
+      font-size:0.95rem;
+      color:#888;
+    }
+    /* PRODUK */
+    .produk-container {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      /* Tambahan background */
+      background: linear-gradient(135deg, #f9e79f 60%, #27ae60 100%);
+      border-radius: 24px;
+      box-shadow: 0 8px 32px #27ae6022;
+      position: relative;
+      z-index: 1;
+    }
+    .produk-container::before {
+      content: "";
+      position: absolute;
+      left: -60px; top: -60px;
+      width: 180px; height: 180px;
+      background: radial-gradient(circle,#2468ac 60%,#fff0 100%);
+      opacity: .13;
+      z-index: 0;
+    }
+    .produk-container::after {
+      content: "";
+      position: absolute;
+      right: -60px; bottom: -60px;
+      width: 180px; height: 180px;
+      background: radial-gradient(circle,#f1c40f 60%,#fff0 100%);
+      opacity: .13;
+      z-index: 0;
+    }
+    .produk {
+      background: rgba(255,255,255,0.97);
+      border-radius: 14px;
+      box-shadow: 0 4px 16px rgba(44,62,80,0.10);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow .3s;
+      min-height: 420px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      position:relative;
+      z-index: 1;
+    }
+    .produk:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow:0 8px 24px rgba(39,174,96,0.18);
+      border:2px solid #2468ac;
+    }
+    .produk img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .produk h3 {
+      font-size: 1.1rem;
+      padding: 15px;
+      color: #2c3e50;
+    }
+    .produk .harga {
+      padding: 0 15px;
+      color: #27ae60;
+      font-weight: bold;
+    }
+    .produk .deskripsi {
+      padding: 10px 15px;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    .produk button {
+      margin: 10px 15px 20px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+      font-weight:600;
+      font-size:1rem;
+    }
+    .produk button:hover {
+      background-color: #2468ac;
+      transform:scale(1.07);
+    }
+    /* KERANJANG */
+    .keranjang {
+      max-width: 800px;
+      margin: 40px auto;
+      background-color: #f1f1f1;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow:0 2px 12px rgba(44,62,80,0.07);
+    }
+    .keranjang h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color:#2468ac;
+    }
+    .keranjang ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .keranjang li {
+      margin: 8px 0;
+      border-bottom: 1px solid #ccc;
+      padding: 5px 0;
+    }
+    /* KONTAK */
+    .kontak {
+      padding: 40px 20px;
+      text-align: center;
+      background-color: #fff;
+      border-radius:12px;
+      box-shadow:0 2px 12px rgba(44,62,80,0.07);
+      max-width:600px;
+      margin:40px auto;
+    }
+    .kontak h2 {
+      margin-bottom: 10px;
+      color:#27ae60;
+    }
+    .kontak a {
+      color: #3498db;
+      text-decoration: none;
+      font-weight:600;
+    }
+    .kontak a:hover {
+      color:#2468ac;
+      text-decoration:underline;
+    }
+    /* FOOTER MENARIK */
+    .footer {
+      background: linear-gradient(90deg,#2468ac,#27ae60);
+      color: white;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size:1rem;
+      box-shadow: 0 -2px 16px rgba(44,62,80,0.10);
+    }
+    .footer-column {
+      flex:1 1 220px;
+      margin: 0 18px 24px 0;
+      min-width:220px;
+    }
+    .footer-column h3 {
+      font-size: 1.08rem;
+      margin-bottom: 15px;
+      color: #f1c40f;
+      font-weight:700;
+      letter-spacing:0.5px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    .footer-column ul li {
+      margin-bottom: 8px;
+    }
+    .footer-column ul li a {
+      color: #fff;
+      font-weight:600;
+      text-decoration:none;
+      transition:.3s;
+      border-bottom:1.5px solid transparent;
+    }
+    .footer-column ul li a:hover {
+      color:#f1c40f;
+      border-bottom:1.5px solid #f1c40f;
+      text-decoration:none;
+      background:rgba(241,196,15,0.08);
+      border-radius:4px;
+      padding-left:4px;
+    }
+    .footer-column ul li a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.footer-column h3 {
+  position: relative;
+}
+.footer-column h3::after {
+  content: "✨";
+  position: absolute;
+  right: -18px;
+  top: 0;
+  font-size: 1.2em;
+  color: #f1c40f;
+  animation: blink 1.5s infinite;
+}
+@keyframes blink {
+  0%,100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+    .footer-payments img, .footer-shipping img, .download-app img {
+      height: 30px;
+      margin: 5px;
+      filter: drop-shadow(0 2px 6px #2468ac33);
+      transition:.3s;
+    }
+    .footer-payments img:hover, .footer-shipping img:hover, .download-app img:hover {
+      transform:scale(1.13) rotate(-5deg);
+      filter: drop-shadow(0 4px 12px #f1c40f88);
+    }
+    .security img {
+      height: 60px;
+      margin-top: 10px;
+      border-radius:8px;
+      background:#fff;
+      padding:6px;
+      box-shadow:0 2px 8px #2468ac22;
+    }
+    .qr-code img {
+      height: 100px;
+      border-radius:8px;
+      background:#fff;
+      padding:8px;
+      box-shadow:0 2px 8px #2468ac22;
+    }
+    @media (max-width:900px) {
+      .card-model { width:46vw; min-width:140px;}
+      .footer { flex-direction:column; gap:24px;}
+      .footer-column { margin-right:0; margin-bottom:24px;}
+    }
+    @media (max-width:600px) {
+      .card-model { width:90vw; min-width:120px;}
+      .hero { padding:40px 8px;}
+      .footer { padding:24px 8px;}
+      .produk-container { grid-template-columns:1fr;}
+      .footer-column { min-width:unset;}
+    }
+    .testimoni-wrap {
+  margin:48px auto 0; 
+  max-width:700px;
+}
+.testimoni-wrap h3 {
+  text-align:center; 
+  color:#27ae60; 
+  margin-bottom:18px;
+  font-size:1.15rem;
+  font-weight:700;
+}
+.testimoni-list {
+  display:flex;flex-wrap:wrap;gap:18px;justify-content:center;
+}
+.testimoni-card {
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.07);
+  padding:18px;
+  width:220px;
+  font-size:1rem;
+  transition:.3s;
+}
+.testimoni-card:hover {
+  box-shadow:0 8px 24px rgba(241,196,15,0.18);
+  transform:scale(1.04);
+}
+.testimoni-card .stars {
+  font-size:1.1rem;
+  font-weight:600;
+  color:#2468ac;
+}
+.testimoni-card .nama {
+  margin-top:8px;
+  font-size:0.95rem;
+  color:#888;
+}
+#scrollTopBtn {
+  display:none;
+  position:fixed;
+  bottom:32px;
+  right:32px;
+  z-index:99;
+  background:#2468ac;
+  color:#fff;
+  border:none;
+  border-radius:50%;
+  width:48px;
+  height:48px;
+  font-size:2rem;
+  box-shadow:0 2px 12px rgba(44,62,80,0.18);
+  cursor:pointer;
+  transition:.3s;
+}
+#scrollTopBtn:hover {
+  background:#27ae60;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ALFIYAN COLLECTION</h1>
+    <nav>
+      <ul>
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        <li><a href="kenapa-belanja.html">Kenapa Belanja di Sini?</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="beranda" class="hero">
+    <h2>Tampil Stylish & Modern</h2>
+    <p>Cari outfit terbaikmu di ALFIYAN COLLECTION — kualitas terbaik, harga bersahabat!</p>
+    
+    <!-- PROMOSI -->
+    <div class="promo-box">
+      <b>Promo Spesial Agustus!</b><br>
+      <ul style="margin:12px 0 0 18px; font-size:1rem;">
+        <li>Diskon hingga <b>30%</b> untuk semua produk!</li>
+        <li>Gratis Ongkir untuk pembelian di atas <b>Rp 200.000</b></li>
+        <li>Hadiah menarik untuk 10 pembeli pertama setiap hari!</li>
+      </ul>
+      <div style="margin-top:16px;">
+        <a href="#produk" class="cta-btn">Belanja Sekarang</a>
+      </div>
+    </div>
+    <!-- END PROMOSI -->
+
+    <!-- MODEL PRODUK -->
+    <div class="model-produk-wrap">
+      <h3>Model-Model Produk Pilihan</h3>
+      <div class="model-produk-list">
+        <div class="card-model">
+          <img src="assets/kameja.jpg" alt="Kemeja Pria Slim Fit">
+          <div class="card-title">Kemeja Pria Slim Fit</div>
+          <div class="card-desc">Modern & Elegan</div>
+        </div>
+        <div class="card-model">
+          <img src="assets/dress wanita.jpg" alt="Dress Wanita Elegan">
+          <div class="card-title">Dress Wanita Elegan</div>
+          <div class="card-desc">Cantik & Stylish</div>
+        </div>
+        <div class="card-model">
+          <img src="assets/baju kaos polos.webp" alt="Kaos Polos Unisex">
+          <div class="card-title">Kaos Polos Unisex</div>
+          <div class="card-desc">Simple & Nyaman</div>
+        </div>
+        <div class="card-model">
+          <img src="assets/daleman pria.webp" alt="Daleman Pria Premium">
+          <div class="card-title">Daleman Pria Premium</div>
+          <div class="card-desc">Lembut & Adem</div>
+        </div>
+        <div class="card-model">
+          <img src="assets/switwerr.jpg" alt="Sweater Katun">
+          <div class="card-title">Sweater Katun</div>
+          <div class="card-desc">Hangat & Trendy</div>
+        </div>
+      </div>
+    </div>
+    <!-- END MODEL PRODUK -->
+
+    <!-- Tambahkan testimoni pembeli di bawah model produk -->
+    <div class="testimoni-wrap">
+  <h3>Apa Kata Pembeli?</h3>
+  <div class="testimoni-list">
+    <div class="testimoni-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div>"Barangnya bagus, pengiriman cepat, adminnya ramah banget!"</div>
+      <div class="nama">- Rina, Surabaya</div>
+    </div>
+    <div class="testimoni-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div>"Kualitas premium, harga terjangkau. Pasti langganan!"</div>
+      <div class="nama">- Andi, Bandung</div>
+    </div>
+    <div class="testimoni-card">
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div>"Ulasan dan ratingnya nyata, jadi makin yakin belanja."</div>
+      <div class="nama">- Siti, Jakarta</div>
+    </div>
+  </div>
+</div>
+
+<!-- Tambahkan di bawah testimoni pada beranda -->
+<div class="promo-special-box" style="margin:48px auto 0;max-width:700px;background:linear-gradient(90deg,#27ae60,#f1c40f);color:#222;border-radius:14px;padding:28px 22px;box-shadow:0 4px 24px rgba(44,62,80,0.10);text-align:center;">
+  <h3 style="color:#2468ac;margin-bottom:12px;">Gabung Member VIP ALFIYAN COLLECTION!</h3>
+  <ul style="text-align:left;max-width:480px;margin:0 auto 18px;font-size:1.08rem;">
+    <li>✅ Dapatkan <b>diskon eksklusif</b> hingga 40% setiap bulan</li>
+    <li>✅ Akses <b>flash sale</b> & produk terbaru lebih dulu</li>
+    <li>✅ <b>Gratis ongkir</b> tanpa minimum belanja</li>
+    <li>✅ Hadiah spesial ulang tahun & event khusus</li>
+    <li>✅ Prioritas layanan pelanggan & pengiriman</li>
+  </ul>
+  <a href="https://wa.me/6282246519768?text=Halo%20saya%20ingin%20daftar%20member%20VIP%20ALFIYAN%20COLLECTION" target="_blank" style="background:#2468ac;color:#fff;padding:12px 32px;border-radius:8px;font-weight:600;text-decoration:none;box-shadow:0 2px 8px #27ae6022;transition:.3s;font-size:1.1rem;display:inline-block;margin-top:10px;">
+    Daftar Sekarang Gratis!
+  </a>
+  <div style="margin-top:14px;font-size:0.97rem;color:#2468ac;">
+    <span>Sudah <b>2.500+</b> pelanggan bergabung dan menikmati keuntungannya!</span>
+  </div>
+</div>
+  </section>
+
+  <section id="produk" class="produk-container">
+    <div class="produk">
+      <img src="assets/kameja.jpg" alt="Kemeja Pria">
+      <h3>Kemeja Pria Slim Fit</h3>
+      <p class="harga">Rp 150.000</p>
+      <p class="deskripsi">Kemeja bahan katun premium cocok untuk kerja dan santai.</p>
+      <button onclick="addToCart('Kemeja Pria Slim Fit')">+ Keranjang</button>
+    </div>
+
+    <div class="produk">
+      <img src="assets/dress wanita.jpg" alt="Dress Wanita">
+      <h3>Dress Wanita Elegan</h3>
+      <p class="harga">Rp 250.000</p>
+      <p class="deskripsi">Dress cantik bahan halus, cocok untuk acara resmi dan kasual.</p>
+      <button onclick="addToCart('Dress Wanita Elegan')">+ Keranjang</button>
+    </div>
+
+    <div class="produk">
+      <img src="assets/baju kaos polos.webp" alt="Kaos Polos">
+      <h3>Kaos Polos Unisex</h3>
+      <p class="harga">Rp 75.000</p>
+      <p class="deskripsi">Kaos nyaman dan adem, cocok untuk sehari-hari.</p>
+      <button onclick="addToCart('Kaos Polos Unisex')">+ Keranjang</button>
+    </div>
+    
+    <div class="produk">
+      <img src="assets/daleman pria.webp" alt="Daleman Pria"/>
+      <h3>Daleman Pria Premium</h3>
+      <p class="harga">Rp 50.000</p>
+      <p class="deskripsi">Nyaman dipakai sehari-hari, tersedia berbagai warna.</p>
+      <button onclick="addToCart('Daleman Pria Premium')">Tambah ke Keranjang</button>
+    </div>
+
+    <div class="produk">
+      <img src="assets/switwerr.jpg" alt="Sweater Katun"/>
+      <h3>Sweater Katun</h3>
+      
+      <p class="deskripsi">Bahan adem cocok di berbagai kondisi cuaca.</p>
+      <p class="harga">Rp 130.000</p>
+      <button onclick="addToCart('Sweater Katun')">Tambah ke Keranjang</button>
+    </div>
+  </section>
+
+  <section class="keranjang">
+    <h2>Keranjang Belanja (<span id="cart-count">0</span>)</h2>
+    <ul id="cart-items"></ul>
+    <!-- Tambahkan form data pelanggan sebelum tombol checkout -->
+    <form id="customer-form" style="max-width:400px;margin:24px auto 0;display:flex;flex-direction:column;gap:12px;">
+      <input type="text" id="customer-name" placeholder="Nama Anda" required style="padding:10px;border-radius:6px;border:1.5px solid #2468ac;">
+      <input type="text" id="customer-address" placeholder="Alamat Lengkap" required style="padding:10px;border-radius:6px;border:1.5px solid #2468ac;">
+      <input type="text" id="customer-phone" placeholder="No HP/WhatsApp" required style="padding:10px;border-radius:6px;border:1.5px solid #2468ac;">
+    </form>
+    <div style="text-align: center;">
+      <button onclick="checkout()" style="padding: 10px 20px; background: #27ae60; color: white; border: none; border-radius: 5px;">Checkout via WhatsApp</button>
+    </div>
+  </section>
+
+  <section id="kontak" class="kontak"> 
+    <h2>Hubungi Kami</h2>
+    <p>Email: <a href="mailto:imamalfian454@gmail.com">imamalfian454@gmail.com</a></p>
+    <p>WhatsApp: <a href="https://wa.me/6282246519768" target="_blank">0822-4651-9768</a></p>
+  </section>
+
+  </footer>
+
+  <script>
+  // Kategori produk (tambahkan kategori pada data produk)
+const productData = {
+  "Kemeja Pria Slim Fit": { desc: "Kemeja bahan katun premium cocok untuk kerja dan santai.", price: 150000, stock: 10, img: "kameja.jpg", kategori: "pria" },
+  "Dress Wanita Elegan": { desc: "Dress cantik bahan halus, cocok untuk acara resmi dan kasual.", price: 250000, stock: 5, img: "dress wanita.jpg", kategori: "wanita" },
+  "Kaos Polos Unisex": { desc: "Kaos nyaman dan adem, cocok untuk sehari-hari.", price: 75000, stock: 20, img: "baju kaos polos.webp", kategori: "unisex" },
+  "Daleman Pria Premium": { desc: "Nyaman dipakai sehari-hari, tersedia berbagai warna.", price: 50000, stock: 15, img: "daleman pria.webp", kategori: "pria" },
+  "Sweater Katun": { desc: "Bahan adem cocok di berbagai kondisi cuaca.", price: 130000, stock: 8, img: "switwerr.jpg", kategori: "unisex" }
+};
+
+  let cart = {};
+
+  // Simpan urutan default
+let currentSort = "";
+let currentFilter = "";
+
+// Render produk dengan filter & sort
+function renderProducts() {
+  const container = document.querySelector('.produk-container');
+  container.innerHTML = '';
+  let products = Object.entries(productData);
+
+  // Filter
+  if (currentFilter) {
+    products = products.filter(([name, data]) => data.kategori === currentFilter);
+  }
+
+  // Sort
+  if (currentSort === "termurah") {
+    products.sort((a, b) => a[1].price - b[1].price);
+  } else if (currentSort === "termahal") {
+    products.sort((a, b) => b[1].price - a[1].price);
+  } else if (currentSort === "terbaru") {
+    products = products.reverse(); // Asumsi produk terbaru di akhir
+  }
+
+  for (const [name, { price, stock, img, desc }] of products) {
+    const div = document.createElement('div');
+    div.className = 'produk';
+    div.innerHTML = `
+      <img src="assets/${img}" alt="${name}">
+      <h3>${name}</h3>
+      <p class="harga">Rp ${price.toLocaleString()}</p>
+      <p class="deskripsi">${desc ? desc : ''}<br>Stok: <span id="stok-${name}">${stock}</span></p>
+      <button id="btn-${name}" onclick="addToCart('${name}')" ${stock === 0 ? 'disabled' : ''}>${stock === 0 ? 'Stok Habis' : '+ Keranjang'}</button>
+      <div class="ulasan" id="ulasan-${name}" style="margin-top:15px;">
+        <h4>Ulasan & Rating</h4>
+        <div id="list-ulasan-${name}"></div>
+        <form onsubmit="submitUlasan(event, '${name}')">
+          <input type="text" name="ulasan" placeholder="Tulis ulasan..." required style="width:60%;">
+          <select name="rating" required>
+            <option value="">Rating</option>
+            <option value="1">1 ⭐</option>
+            <option value="2">2 ⭐</option>
+            <option value="3">3 ⭐</option>
+            <option value="4">4 ⭐</option>
+            <option value="5">5 ⭐</option>
+          </select>
+          <button type="submit">Kirim</button>
+        </form>
+      </div>
+    `;
+    container.appendChild(div);
+    renderUlasan(name);
+  }
+}
+
+  function addToCart(productName) {
+    if (productData[productName].stock > 0) {
+      cart[productName] = (cart[productName] || 0) + 1;
+      productData[productName].stock--;
+      updateCart();
+      updateStockDisplay(productName);
+    }
+  }
+
+  function removeFromCart(productName) {
+    if (cart[productName]) {
+      cart[productName]--;
+      productData[productName].stock++;
+      if (cart[productName] <= 0) delete cart[productName];
+      updateCart();
+      updateStockDisplay(productName);
+    }
+  }
+
+  function updateStockDisplay(productName) {
+    document.getElementById(`stok-${productName}`).textContent = productData[productName].stock;
+    const btn = document.getElementById(`btn-${productName}`);
+    if (productData[productName].stock === 0) {
+      btn.disabled = true;
+      btn.textContent = 'Stok Habis';
+    } else {
+      btn.disabled = false;
+      btn.textContent = '+ Keranjang';
+    }
+  }
+
+  function updateCart() {
+    const cartItems = document.getElementById("cart-items");
+    const cartCount = document.getElementById("cart-count");
+
+    cartItems.innerHTML = "";
+    let totalItems = 0;
+    let totalHarga = 0;
+
+    for (const item in cart) {
+      totalItems += cart[item];
+      const harga = productData[item].price || 0;
+      totalHarga += cart[item] * harga;
+
+      const li = document.createElement("li");
+      li.innerHTML = `${item} x ${cart[item]} - Rp ${(harga * cart[item]).toLocaleString()} 
+      <button onclick="removeFromCart('${item}')" style="margin-left:10px;background:#e74c3c;color:white;border:none;border-radius:4px;padding:4px 8px;cursor:pointer;">X</button>`;
+      cartItems.appendChild(li);
+    }
+
+    if (totalHarga > 0) {
+      const totalTag = document.createElement("li");
+      totalTag.style.fontWeight = "bold";
+      totalTag.style.marginTop = "15px";
+      totalTag.innerHTML = `Total Harga: Rp ${totalHarga.toLocaleString()}`;
+      cartItems.appendChild(totalTag);
+    }
+
+    cartCount.textContent = totalItems;
+  }
+
+  // Pindahkan fungsi checkout ke luar!
+  function checkout() {
+    if (Object.keys(cart).length === 0) {
+      alert("Keranjang masih kosong!");
+      return;
+    }
+    // Ambil data pelanggan
+    const name = document.getElementById("customer-name").value.trim();
+    const address = document.getElementById("customer-address").value.trim();
+    const phone = document.getElementById("customer-phone").value.trim();
+
+    if (!name || !address || !phone) {
+      alert("Mohon lengkapi nama, alamat, dan no HP Anda!");
+      return;
+    }
+
+    
+    let message = `Halo, saya ingin memesan:\n\n`;
+    for (const item in cart) {
+      message += `- ${item} x ${cart[item]}\n`;
+    }
+    message += `\nNama: ${name}\nAlamat: ${address}\nNo HP: ${phone}`;
+
+    const waNumber = "6282246519768";
+    const encoded = encodeURIComponent(message);
+    window.open(`https://wa.me/${waNumber}?text=${encoded}`, "_blank");
+  }
+
+  function getUlasan(productName) {
+  const data = localStorage.getItem("ulasan_" + productName);
+  return data ? JSON.parse(data) : [];
+}
+
+function renderUlasan(productName) {
+  const ulasanList = getUlasan(productName);
+  const container = document.getElementById("list-ulasan-" + productName);
+  container.innerHTML = "";
+  if (ulasanList.length === 0) {
+    container.innerHTML = "<i>Belum ada ulasan.</i>";
+    return;
+  }
+  ulasanList.forEach(u => {
+    const div = document.createElement("div");
+    div.style.marginBottom = "8px";
+    div.innerHTML = `<b>${"⭐".repeat(u.rating)}</b> - ${u.ulasan}`;
+    container.appendChild(div);
+  });
+}
+
+function submitUlasan(e, productName) {
+  e.preventDefault();
+  const ulasan = e.target.ulasan.value;
+  const rating = parseInt(e.target.rating.value);
+  if (!ulasan || !rating) return;
+  const ulasanList = getUlasan(productName);
+  ulasanList.push({ ulasan, rating });
+  localStorage.setItem("ulasan_" + productName, JSON.stringify(ulasanList));
+  renderUlasan(productName);
+  e.target.reset();
+}
+
+// Panggil render saat halaman dimuat
+  document.addEventListener("DOMContentLoaded", function() {
+    renderProducts();
+    updateCart();
+  });
+
+  // Tambahkan script traffic pengunjung
+document.addEventListener("DOMContentLoaded", function() {
+  // Hitung pengunjung hari ini (localStorage)
+  const today = new Date().toISOString().slice(0,10);
+  const key = "visitor_" + today;
+  let count = localStorage.getItem(key);
+
+  if (!sessionStorage.getItem("visited_" + today)) {
+    count = count ? parseInt(count) + 1 : 1;
+    localStorage.setItem(key, count);
+    sessionStorage.setItem("visited_" + today, "true");
+  }
+
+  document.querySelector("#visitor-count b").textContent = count || 1;
+});
+
+window.onscroll = function() {
+  document.getElementById("scrollTopBtn").style.display = (document.documentElement.scrollTop > 200) ? "block" : "none";
+};
+document.getElementById("scrollTopBtn").onclick = function() {
+  window.scrollTo({top:0,behavior:'smooth'});
+};
+
+document.getElementById("search-form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const keyword = document.getElementById("search-input").value.trim().toLowerCase();
+  const container = document.querySelector('.produk-container');
+  container.innerHTML = '';
+  let found = false;
+  for (const name in productData) {
+    if (name.toLowerCase().includes(keyword) || productData[name].desc.toLowerCase().includes(keyword)) {
+      const { price, stock, img, desc } = productData[name];
+      const div = document.createElement('div');
+      div.className = 'produk';
+      div.innerHTML = `
+        <img src="assets/${img}" alt="${name}">
+        <h3>${name}</h3>
+        <p class="harga">Rp ${price.toLocaleString()}</p>
+        <p class="deskripsi">${desc ? desc : ''}<br>Stok: <span id="stok-${name}">${stock}</span></p>
+        <button id="btn-${name}" onclick="addToCart('${name}')" ${stock === 0 ? 'disabled' : ''}>${stock === 0 ? 'Stok Habis' : '+ Keranjang'}</button>
+        <div class="ulasan" id="ulasan-${name}" style="margin-top:15px;">
+          <h4>Ulasan & Rating</h4>
+          <div id="list-ulasan-${name}"></div>
+          <form onsubmit="submitUlasan(event, '${name}')">
+            <input type="text" name="ulasan" placeholder="Tulis ulasan..." required style="width:60%;">
+            <select name="rating" required>
+              <option value="">Rating</option>
+              <option value="1">1 ⭐</option>
+              <option value="2">2 ⭐</option>
+              <option value="3">3 ⭐</option>
+              <option value="4">4 ⭐</option>
+              <option value="5">5 ⭐</option>
+            </select>
+            <button type="submit">Kirim</button>
+          </form>
+        </div>
+      `;
+      container.appendChild(div);
+      renderUlasan(name);
+      found = true;
+    }
+  }
+  if (!found) {
+    container.innerHTML = '<div style="text-align:center;padding:40px 0;font-size:1.15rem;color:#e74c3c;">Produk tidak ditemukan.</div>';
+  }
+});
+  </script>
+
+  <!-- Traffic Pengunjung di pojok kiri bawah -->
+  <div id="visitor-box" style="position:fixed;left:18px;bottom:18px;z-index:99;background:rgba(241,196,15,0.93);color:#2c3e50;padding:12px 22px;border-radius:10px;box-shadow:0 2px 12px rgba(44,62,80,0.12);font-size:1.08rem;">
+    <img src="assets/webtraffic.png" alt="Traffic" style="height:22px;vertical-align:middle;margin-right:8px;">
+    <span id="visitor-count">Pengunjung hari ini : <b>0</b></span>
+  </div>
+
+  <!-- Tambahkan tombol scroll to top -->
+<button id="scrollTopBtn" title="Kembali ke atas">&#8679;</button>
+
+<!-- Footer dengan ikon sosial media dan tulisan -->
+<div class="footer" style="justify-content:center;align-items:center;gap:32px;">
+  <span style="font-size:1.08rem;color:#fff;font-weight:600;margin-right:18px;letter-spacing:0.5px;">
+    Temukan kami di :
+  </span>
+  <a href="https://wa.me/6282246519768" target="_blank" title="WhatsApp" style="margin:0 12px;">
+    <img src="assets/wa.png" alt="WhatsApp" style="height:42px;width:42px;border-radius:50%;box-shadow:0 2px 8px #27ae6022;transition:.3s;">
+  </a>
+  <a href="https://www.instagram.com/imam_alfiyan04/" target="_blank" title="Instagram" style="margin:0 12px;">
+    <img src="assets/ig.png" alt="Instagram" style="height:42px;width:42px;border-radius:50%;box-shadow:0 2px 8px #2468ac22;transition:.3s;">
+  </a>
+  <a href="https://www.tiktok.com/@imam_alfiyan04" target="_blank" title="TikTok" style="margin:0 12px;">
+    <img src="assets/tiktok.png" alt="TikTok" style="height:42px;width:42px;border-radius:50%;box-shadow:0 2px 8px #00000022;transition:.3s;">
+  </a>
+  <a href="https://shopee.co.id/mangbudisnack" target="_blank" title="Shopee" style="margin:0 12px;">
+    <img src="assets/shopee.png" alt="Shopee" style="height:42px;width:42px;border-radius:50%;box-shadow:0 2px 8px #f1c40f22;transition:.3s;">
+  </a>
+</div>
+
+<!-- Tambahkan di <style> agar ikon makin menarik -->
+<style>
+.footer a img:hover {
+  transform:scale(1.15) rotate(-8deg);
+  box-shadow:0 4px 16px #27ae60aa;
+}
+.footer {
+  background: linear-gradient(90deg,#2468ac,#27ae60);
+  padding: 32px 0 24px 0;
+  border-top-left-radius:18px;
+  border-top-right-radius:18px;
+}
+</style>
+
+<!-- Tambahkan di <style> untuk banner animasi -->
+<style>
+@keyframes bannerAnim {
+  0% { box-shadow:0 4px 24px #2468ac22; transform:scale(1);}
+  100% { box-shadow:0 8px 32px #f1c40f44; transform:scale(1.04);}
+}
+#banner-animasi {
+  letter-spacing:0.5px;
+  text-align:center;
+}
+</style>
+
+</body>
+</html>
